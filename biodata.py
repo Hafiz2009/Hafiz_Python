@@ -1,0 +1,7 @@
+print("Nama          :  Muhamad Hafiz Mukti Wibowo")
+print("Kelas         :  XI RPL")
+print("NO.Absen      :  23")
+print("Alamat        :  Perum Mentari Bumi S Candi Sidoarjo")
+print("Asal Sekolah  :  SMKS Antartika 1 Sidoarjo")
+print("Tempat Lahir  :  Kediri")
+print("Tanggal Lahir :  20-02-2009")
