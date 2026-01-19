@@ -8,7 +8,7 @@ nama_akhir = "Fame"
 nama_lengkap = nama_pertama + nama_tengah + nama_akhir
 print(nama_lengkap)
 
-nama_lengkap = nama_pertama + " " + nama_tengah + "'" + nama_akhir
+nama_lengkap = nama_pertama                                                                                                                                                               + " " + nama_tengah + "'" + nama_akhir
 print(nama_lengkap)
 
 # 2. menghitung panjang string

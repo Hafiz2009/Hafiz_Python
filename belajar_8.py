@@ -1,4 +1,4 @@
-# operasi logika dan boolean 
+# operasi logika atau boolean 
 
 # not, or, and, xor
 
